@@ -11,7 +11,11 @@ The matrix_mult_CUDA.cu is the CUDA code for the GPU program
 Running MatrixMultTimeProgram.py produces "benchmark_results.csv"
 
 N = matrix size
+
 Tile = is CUDA specific for size of chunks
+
 CPU_ms = is CPU computation time in ms
+
 GPU_ms = is GPU computation time in ms
+
 speedup = is calculated by CPU_ms/GPU_ms
